@@ -1,0 +1,41 @@
+{
+  "default_focus": "GraphAD cross-domain transfer; spectral methods; filtering; diffusion; graph signal processing; anomaly scoring; data augmentation",
+  "user_profile": {
+    "identity": "Graduate student at the Faculty of Computing, Harbin Institute of Technology",
+    "research_direction": "Graph Anomaly Detection",
+    "current_goal": "Cross-domain transfer from graph signal processing, spectral methods, diffusion models, and related areas to graph anomaly detection"
+  },
+  "default_inbox": "papers/inbox",
+  "default_output_dir": "outputs/paper_deep_reading",
+  "generate_docx": true,
+  "show_chat_summary": true,
+  "update_memory_db": true,
+  "docx_style": {
+    "english_font": "Times New Roman",
+    "chinese_font": "Microsoft YaHei",
+    "formula_policy": "Use WPS/Office-compatible LaTeX equation when possible; otherwise render formulas as consistent high-resolution images."
+  },
+  "required_sections": [
+    "论文基本信息",
+    "中文标题与一句话概括",
+    "摘要原文翻译",
+    "引言原文翻译",
+    "结论原文翻译",
+    "阅读导航",
+    "Framework图与数据流动解读",
+    "Issues与现有方法局限",
+    "创新点和Method模块拆解",
+    "专业术语分级解释",
+    "算法流程总结",
+    "实验设置、数据集、指标与结果",
+    "源码、数据集与复现情况",
+    "局限与启发",
+    "本地记录数据库更新摘要"
+  ],
+  "global_mode": "auto",
+  "global_home": "%USERPROFILE%/.paper-deep-reading",
+  "global_inbox": "%USERPROFILE%/.paper-deep-reading/papers/inbox",
+  "global_output_dir": "%USERPROFILE%/.paper-deep-reading/outputs",
+  "global_data_dir": "%USERPROFILE%/.paper-deep-reading/data",
+  "default_data_dir": "skills/paper-deep-reading/data"
+}

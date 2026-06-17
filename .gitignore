@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Generated reports and temporary outputs
+outputs/*
+!outputs/
+!outputs/paper_deep_reading/
+!outputs/paper_deep_reading/.gitkeep
+*.docx
+*.pdf
+*.tmp
+*.log
+
+# Raw papers
+papers/*
+!papers/
+!papers/inbox/
+!papers/inbox/.gitkeep
+
+# Runtime memory DB: keep private by default
+skills/paper-deep-reading/data/*.jsonl
+!skills/paper-deep-reading/data/*.example.jsonl
+skills/paper-deep-reading/data/*.db
+skills/paper-deep-reading/data/*.sqlite
+skills/paper-deep-reading/data/*.pkl
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

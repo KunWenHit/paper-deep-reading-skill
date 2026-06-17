@@ -1,0 +1,1 @@
+{"record_type": "term", "term_en": "Graph Signal Denoising", "term_zh": "图信号去噪", "domain": "图信号处理", "difficulty": 3, "importance": 5, "explanation": "把节点特征看作定义在图上的信号，利用图结构把噪声成分压低。", "math_core": "常见直觉是平滑相邻节点上的低频信号，同时抑制不符合图结构的高频扰动。", "formula_notes": "示例记录不绑定具体论文公式。", "role_in_paper": "示例：可作为异常检测前的特征净化步骤。", "reusable_hint": "遇到谱滤波、图平滑、频域去噪论文时可复用该理解框架。"}

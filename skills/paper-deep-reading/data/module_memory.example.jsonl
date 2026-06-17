@@ -1,0 +1,1 @@
+{"record_type": "module", "module_name": "Spectral Filtering + Anomaly Scoring（谱滤波 + 异常打分）", "problem": "示例：利用频域结构区分正常模式与异常扰动。", "input": "图结构、节点特征或图信号。", "core_operation": "对图信号进行谱域变换或近似滤波，再计算残差/偏离度。", "output": "节点或图级异常分数。", "why_effective": "异常常表现为与局部结构或主频模式不一致的成分。", "reusable_hint": "可迁移到 GraphAD 中的频谱滤波、残差传播和异常打分模块分析。"}
